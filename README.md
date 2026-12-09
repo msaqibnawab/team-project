@@ -1,6 +1,6 @@
 # Team Project
 
-A practice project for learning Git and GitHub collaboration.
+A professional web development project.
 
 ## Developers
 
