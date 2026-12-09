@@ -1,6 +1,6 @@
 # Team Project
 
-A professional web development project.
+A professional and collaborative web development project.
 
 ## Developers
 
